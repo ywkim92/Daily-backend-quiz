@@ -8,16 +8,16 @@
 
 - [SQL](sql.md) · 21문항
 - [FastAPI](fastapi.md) · 7문항
-- [HTTP](http.md) · 12문항
+- [HTTP](http.md) · 13문항
 - [ORM](orm.md) · 4문항
-- [백엔드 일반](backend.md) · 17문항
-- [Redis](redis.md) · 6문항
+- [백엔드 일반](backend.md) · 18문항
+- [Redis](redis.md) · 7문항
 - [Celery](celery.md) · 2문항
 
 ## 중국어
 
-- [중국어](chinese/chinese.md) · 11문항
+- [중국어](chinese/chinese.md) · 12문항
 
 ## 한문
 
-- [한문](chinese/hanmun.md) · 10문항
+- [한문](chinese/hanmun.md) · 11문항
