@@ -18,3 +18,4 @@
 - 2026-12-22 · [AsyncSession 커밋 후 속성 만료](../daily/2026-12/2026-12-22.md#q05)
 - 2026-12-24 · [SQLAlchemy Identity Map과 refresh](../daily/2026-12/2026-12-24.md#q01)
 - 2026-12-30 · [SQLAlchemy autoflush 오류와 세션 복구](../daily/2026-12/2026-12-30.md#q01)
+- 2027-01-01 · [ORM JSON 컬럼의 제자리 수정 감지](../daily/2027-01/2027-01-01.md#q04)
