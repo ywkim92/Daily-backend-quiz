@@ -6,18 +6,18 @@
 
 ## 백엔드
 
-- [SQL](sql.md) · 34문항
+- [SQL](sql.md) · 35문항
 - [FastAPI](fastapi.md) · 14문항
 - [HTTP](http.md) · 23문항
 - [ORM](orm.md) · 11문항
-- [백엔드 일반](backend.md) · 24문항
+- [백엔드 일반](backend.md) · 25문항
 - [Redis](redis.md) · 16문항
-- [Celery](celery.md) · 9문항
+- [Celery](celery.md) · 10문항
 
 ## 중국어
 
-- [중국어](chinese/chinese.md) · 20문항
+- [중국어](chinese/chinese.md) · 21문항
 
 ## 한문
 
-- [한문](chinese/hanmun.md) · 19문항
+- [한문](chinese/hanmun.md) · 20문항
